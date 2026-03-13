@@ -1,4 +1,6 @@
 /** @type {import('tailwindcss').Config} */
+import tailwindScrollbar from 'tailwind-scrollbar';
+
 export default {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
@@ -14,13 +16,13 @@ export default {
       },
       fontFamily: {
         inter: ["Inter", "Arial", "Helvetica", "sans-serif"],
-        roboto: ["Roboto", "sans-serif"], // Corrected quotation
-        manrope: ["Manrope", "sans-serif"], // Added Manrope since it’s in your CSS
+        roboto: ["Roboto", "sans-serif"],
+        manrope: ["Manrope", "sans-serif"],
         sans: ['DM Sans', 'sans-serif'],
       },
     },
   },
-  plugins: [require('@tailwindcss/line-clamp'),
-    require('tailwind-scrollbar')
+  plugins: [
+    tailwindScrollbar
   ],
 };

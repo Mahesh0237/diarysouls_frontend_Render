@@ -1,5 +1,5 @@
 const config = {
-    api_url: 'http://localhost:5001',
+    api_url: 'https://diarysouls-backend-render.onrender.com',
     main_url: 'http://localhost:3000',
     // api_url: 'http://192.168.1.11:5001',
     // main_url: 'http://192.168.1.11:3121',

@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@source "../node_modules/@nayeshdaggula/tailify";
+@source "node_modules/@nayeshdaggula/tailify";
 
 @custom-variant dark (&:where([data-tailify-theme-variant=dark], [data-tailify-theme-variant=dark] *));
 
